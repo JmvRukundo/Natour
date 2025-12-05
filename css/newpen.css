@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+@import 'newpen.scss';
+nav {
+    margin:30px;
+    background-color: #f9ed69;
+}
+nav::after{
+    content: '';
+    clear: both;
+    display: table;
+}
+.navigation{
+    list-style: none;
+    float: left;
+    li{
+      display: inline-block;
+      margin-left: 30px;
+   }   
+ .navigation:first-child{
+    margin: 0;
+ }
+ a:link{
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #333;
+ }
+}
+.button{
+    float: right;
+    
+}
+.btn-main,
+.btn-hot{
+    color: white;
+}
+.btn-main:link,
+.btn-hot:link{
+    padding: 10px;
+    display: inline-block;
+    text-align: center;
+    border-radius: 100px;
+    text-decoration: none;
+    text-transform: uppercase;
+    width: 150px;
+    color: #eee;
+}
+.btn-main:link{
+    background-color: #f08a5d;
+    color: #eee;
+}
+.btn-main:hover{
+    background-color: darken( #ea5717,15%);
+}
+.btn-hot:link{
+    background-color: #b83b5e;
+}
+.btn-hot:hover{
+    background-color:lighten(#b83b5e,15%);
+}
